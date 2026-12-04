@@ -47,3 +47,4 @@ pre.long:not(.open)::after{content:"";position:absolute;left:0;right:0;bottom:0;
 @media (max-width:420px){.grid{grid-template-columns:1fr}.hero h1{font-size:27px}}
 .thumb{margin:-16px -16px 0;border-radius:14px 14px 0 0;overflow:hidden;background:var(--code);display:flex;justify-content:center}
 .thumb img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain}
+.sentinel{height:1px;margin:0;padding:0;border:0;visibility:hidden;pointer-events:none}

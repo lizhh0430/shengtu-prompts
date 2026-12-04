@@ -124,3 +124,69 @@
 - 精灵丛林与魔幻城堡 — 作者：Diffus 图库（页面署名上传者：Kate Thompson，自述为图库编辑；原作者未标明） — https://www.diffus.me/gallery/mystical-forest-with-enchanted-castle
 - 雾山之巅的汉服少女（水墨风） — 作者：Diffus 图库（页面署名上传者：Kate Thompson，自述为图库编辑；原作者未标明） — https://www.diffus.me/gallery/hanfu-girl-on-misty-mountaintop
 
+## GitHub · awesome-midjourney-v7-example-prompts（16 条）
+
+- FPV Forest Flight — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/cinematic.md#1-fpv-forest-flight
+- Aerial Alpine Valley — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/cinematic.md#2-aerial-alpine-valley
+- Cyberpunk Tokyo Tracking — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/cinematic.md#3-cyberpunk-tokyo-tracking
+- Sci-Fi Corridor — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/cinematic.md#7-sci-fi-corridor
+- Misty Mountain Village — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/nature-landscape.md#1-misty-mountain-village
+- Aurora Borealis — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/nature-landscape.md#3-aurora-borealis
+- Brutalist Library — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/architecture.md#prompt-4-brutalist-library
+- Sunken Living Room Interior — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/architecture.md#prompt-7-sunken-living-room-interior
+- Isometric City Map — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/3d-isometric.md#prompt-2-isometric-city-map
+- Product Exploded View — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/3d-isometric.md#prompt-5-product-exploded-view
+- Metallic Paint Collision — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/abstract-artistic.md#prompt-1-metallic-paint-collision
+- Ink in Water Galaxy — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/abstract-artistic.md#prompt-3-ink-in-water-galaxy
+- Perfume Bottle Elegance — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/product-commercial.md#prompt-2-perfume-bottle-elegance
+- Food Photography Flat Lay — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/product-commercial.md#prompt-6-food-photography-flat-lay
+- Jazz Night Poster — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/text-typography.md#prompt-1-jazz-night-poster
+- Watercolor Storybook — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/anime-illustration.md#prompt-4-watercolor-storybook
+
+## GitHub · awesome-gpt4o-images（gpt-image-1 官方示例）（12 条）
+
+- Color Wheel Logo — 作者：OpenAI — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/gpt-image-1/gpt-image-1-en.md#example-1 （原帖：https://platform.openai.com/docs/guides/image-generation）
+- 3D Isometric City Simulation View — 作者：OpenAI — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/gpt-image-1/gpt-image-1-en.md#example-7 （原帖：https://platform.openai.com/docs/guides/image-generation）
+- Blown Glass Speaker — 作者：OpenAI — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/gpt-image-1/gpt-image-1-en.md#example-8 （原帖：https://platform.openai.com/docs/guides/image-generation）
+- Kyoto Travel Guide Cover — 作者：OpenAI — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/gpt-image-1/gpt-image-1-en.md#example-10 （原帖：https://platform.openai.com/docs/guides/image-generation）
+- Lifestyle Magazine Cover ('Urban Pulse') — 作者：OpenAI — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/gpt-image-1/gpt-image-1-en.md#example-12 （原帖：https://platform.openai.com/docs/guides/image-generation）
+- Italian Cafe Menu Design — 作者：OpenAI — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/gpt-image-1/gpt-image-1-en.md#example-14 （原帖：https://platform.openai.com/docs/guides/image-generation）
+- Guacamole Ingredients Layout — 作者：OpenAI — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/gpt-image-1/gpt-image-1-en.md#example-16 （原帖：https://platform.openai.com/docs/guides/image-generation）
+- Educational Whale Poster — 作者：OpenAI — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/gpt-image-1/gpt-image-1-en.md#example-21 （原帖：https://platform.openai.com/docs/guides/image-generation）
+- Protein Bar Packaging ('GPU Crunch') — 作者：OpenAI — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/gpt-image-1/gpt-image-1-en.md#example-22 （原帖：https://platform.openai.com/docs/guides/image-generation）
+- Indie Album Cover ('Neon Dusk') — 作者：OpenAI — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/gpt-image-1/gpt-image-1-en.md#example-23 （原帖：https://platform.openai.com/docs/guides/image-generation）
+- Blobby Alien Character Render — 作者：OpenAI — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/gpt-image-1/gpt-image-1-en.md#example-24 （原帖：https://platform.openai.com/docs/guides/image-generation）
+- Fantasy Dreamscape Environment — 作者：OpenAI — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/gpt-image-1/gpt-image-1-en.md#example-26 （原帖：https://platform.openai.com/docs/guides/image-generation）
+
+## GitHub · awesome-gpt-image-1.5（12 条）
+
+- German alphabet poster for children — 作者：smn Sk — https://github.com/YouMind-OpenLab/awesome-gpt-image-1.5/blob/main/README.md （原帖：https://x.com/smnSk241687/status/2001293727227105678）
+- Flat vector illustration of a woman working — 作者：PromptlyAI — https://github.com/YouMind-OpenLab/awesome-gpt-image-1.5/blob/main/README.md （原帖：https://x.com/PromptlyAI_YT/status/2001303013567181294）
+- Christmas Wreath Generation — 作者：カーブミラー — https://github.com/YouMind-OpenLab/awesome-gpt-image-1.5/blob/main/README.md （原帖：https://x.com/kabumira862571/status/2002524462739276233）
+- Complex Four-Quadrant Paper World Composite Prompt — 作者：两斤 — https://github.com/YouMind-OpenLab/awesome-gpt-image-1.5/blob/main/README.md （原帖：https://x.com/0x00_Krypt/status/2002320422046724291）
+- Western Manuscript Style Illustration for 'Orychophragmus violaceus' — 作者：Vania — https://github.com/YouMind-OpenLab/awesome-gpt-image-1.5/blob/main/README.md （原帖：https://x.com/VantageAdol/status/2001954657380470944）
+- Still-Life Object Portrait Illusion — 作者：Umesh — https://github.com/YouMind-OpenLab/awesome-gpt-image-1.5/blob/main/README.md （原帖：https://x.com/umesh_ai/status/2001927052921065960）
+- Ultra-Realistic Cloud Silhouette — 作者：Dr.duet — https://github.com/YouMind-OpenLab/awesome-gpt-image-1.5/blob/main/README.md （原帖：https://x.com/Sheldon056/status/2001858905757126660）
+- Advanced Product Photography Prompt for GPT Image 1.5 — 作者：岚叔 — https://github.com/YouMind-OpenLab/awesome-gpt-image-1.5/blob/main/README.md （原帖：https://x.com/LufzzLiz/status/2001831802269499412）
+- Gachapon Capsule Toy Design — 作者：富田 良治（とみー）｜現代版駄菓子屋 富田商店｜スナックトミタ — https://github.com/YouMind-OpenLab/awesome-gpt-image-1.5/blob/main/README.md （原帖：https://x.com/tomita777tomita/status/2001808167580373298）
+- Desert Ruins of Pure Math Grid — 作者：Gadgetify — https://github.com/YouMind-OpenLab/awesome-gpt-image-1.5/blob/main/README.md （原帖：https://x.com/Gdgtify/status/2001771705400766676）
+- Extreme Food Art Grid of New York Neighborhoods — 作者：Gadgetify — https://github.com/YouMind-OpenLab/awesome-gpt-image-1.5/blob/main/README.md （原帖：https://x.com/Gdgtify/status/2001662485519306967）
+- Qing Dynasty Architectural Design Archive Simulation — 作者：VoxcatAI — https://github.com/YouMind-OpenLab/awesome-gpt-image-1.5/blob/main/README.md （原帖：https://x.com/VoxcatAI/status/2001442646196392113）
+
+## GitHub · Awesome-AI-Images-Prompts（7 条）
+
+- 票据风格 (ticket)封面 — 作者：dongyubin — https://github.com/dongyubin/Awesome-AI-Images-Prompts/blob/main/README.md
+- 矢量插画封面 — 作者：dongyubin — https://github.com/dongyubin/Awesome-AI-Images-Prompts/blob/main/README.md
+- 强叙事自媒体封面 — 作者：dongyubin — https://github.com/dongyubin/Awesome-AI-Images-Prompts/blob/main/README.md
+- 黑白灰先锋海报设计 — 作者：@AdrianPunk115 — https://github.com/dongyubin/Awesome-AI-Images-Prompts/blob/main/README.md （原帖：https://x.com/AdrianPunk115/status/2064944838035022034）
+- 中式天庭+东方神话+巨型建筑 — 作者：dongyubin — https://github.com/dongyubin/Awesome-AI-Images-Prompts/blob/main/README.md
+- 东方神话人物志百科海报 — 作者：dongyubin — https://github.com/dongyubin/Awesome-AI-Images-Prompts/blob/main/README.md
+- 手绘风格黑白插画 — 作者：dongyubin — https://github.com/dongyubin/Awesome-AI-Images-Prompts/blob/main/README.md
+
+## GitHub · awesome-image-prompts（5 条）
+
+- Steampunk Scientist Inventor Character — 作者：@tejasashinde — https://github.com/tejasashinde/awesome-image-prompts/blob/main/README.md
+- Cute AI Mascot with 6 poses — 作者：@tejasashinde — https://github.com/tejasashinde/awesome-image-prompts/blob/main/README.md
+- Infographic Poster Explaining Rain Cycle — 作者：@tejasashinde — https://github.com/tejasashinde/awesome-image-prompts/blob/main/README.md
+- Knolling-style Flat-lay Arrangement of Professional Camera Gear — 作者：@tejasashinde — https://github.com/tejasashinde/awesome-image-prompts/blob/main/README.md
+- Swiss Alps at Sunrise — 作者：@tejasashinde — https://github.com/tejasashinde/awesome-image-prompts/blob/main/README.md

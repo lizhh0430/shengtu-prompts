@@ -61,15 +61,61 @@ function match(p){
     var ws=state.q.toLowerCase().split(/\s+/).filter(Boolean);for(var i=0;i<ws.length;i++)if(h.indexOf(ws[i])<0)return false}
   return true;
 }
-function render(){
-  var list=all.filter(match);var g=$('grid');g.textContent='';
-  var frag=document.createDocumentFragment();list.forEach(function(p){frag.appendChild(card(p))});g.appendChild(frag);
-  $('count').textContent='共 '+list.length+' / '+all.length+' 条';
-  $('empty').hidden=list.length>0;
-  document.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('on',c.dataset.v===state.cat)});
+var PAGE=24;
+var filtered=[];
+var shown=0;
+
+function updateHash(){
   var h=new URLSearchParams();Object.keys(state).forEach(function(k){if(state[k])h.set(k,state[k]===true?'1':state[k])});
   var s=h.toString();try{history.replaceState(null,'',s?'#'+s:location.pathname+location.search)}catch(e){}
 }
+
+function appendPage(){
+  if(shown>=filtered.length)return;
+  var g=$('grid');
+  var frag=document.createDocumentFragment();
+  var end=Math.min(shown+PAGE,filtered.length);
+  for(var i=shown;i<end;i++)frag.appendChild(card(filtered[i]));
+  g.appendChild(frag);
+  shown=end;
+  var sen=$('sentinel');
+  if(sen)sen.hidden=shown>=filtered.length;
+}
+
+function nearBottom(){
+  var doc=document.documentElement;
+  return (window.innerHeight+window.pageYOffset)>=(doc.scrollHeight-800);
+}
+
+function onScroll(){
+  if(nearBottom())appendPage();
+}
+
+function setupInfinite(){
+  var sen=$('sentinel');
+  if(sen&&'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      if(entries.some(function(e){return e.isIntersecting}))appendPage();
+    },{root:null,rootMargin:'600px 0px',threshold:0});
+    io.observe(sen);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+}
+
+function render(){
+  filtered=all.filter(match);
+  shown=0;
+  $('grid').textContent='';
+  $('count').textContent='共 '+filtered.length+' / '+all.length+' 条';
+  $('empty').hidden=filtered.length>0;
+  var sen=$('sentinel');
+  if(sen)sen.hidden=filtered.length===0;
+  document.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('on',c.dataset.v===state.cat)});
+  updateHash();
+  try{window.scrollTo(0,0)}catch(e){}
+  appendPage();
+}
+
 function init(){
   all=DATA;if(!all){$('count').textContent='数据加载失败';return}
   $('meta').textContent='共收录 '+all.length+' 条 · 最近更新 '+(window.PROMPT_DATA.updated||'');
@@ -87,6 +133,7 @@ function init(){
   $('fSource').addEventListener('change',function(){state.src=this.value;render()});
   $('fNeg').addEventListener('change',function(){state.neg=this.checked;render()});
   $('reset').addEventListener('click',function(){state={q:'',cat:'',model:'',style:'',src:'',neg:false};$('q').value='';['fCategory','fModel','fStyle','fSource'].forEach(function(i){$(i).value=''});$('fNeg').checked=false;render()});
+  setupInfinite();
   render();
 }
 if(DATA){init()}else{
