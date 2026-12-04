@@ -45,3 +45,5 @@ pre.long:not(.open)::after{content:"";position:absolute;left:0;right:0;bottom:0;
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#222;color:#fff;padding:8px 16px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:.2s}
 .toast.show{opacity:1;transform:translateX(-50%)}
 @media (max-width:420px){.grid{grid-template-columns:1fr}.hero h1{font-size:27px}}
+.thumb{margin:-16px -16px 0;border-radius:14px 14px 0 0;overflow:hidden;background:var(--code);display:flex;justify-content:center}
+.thumb img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain}

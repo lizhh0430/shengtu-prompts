@@ -21,7 +21,7 @@
 - 彩色矢量艺术城市海报 — 作者：@michaelrabone — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/README.md#cases-59 （原帖：https://x.com/michaelrabone/status/1913865394139316291）
 - 小红书封面 — 作者：@balconychy — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/README.md#cases-22 （原帖：https://x.com/balconychy/status/1905507936526627078）
 
-## GitHub · awesome-nano-banana-pro-prompts（17 条）
+## GitHub · awesome-nano-banana-pro-prompts（26 条）
 
 - 复古胶片风人像 — 作者：dreamy digital arts — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/dreamydigiarts/status/2124337084575932832）
 - 海边写实人像 — 作者：Aynelle — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/aynellex/status/2123415106650611885）
@@ -40,8 +40,17 @@
 - 体素风漂浮岛城市 — 作者：JimmyAI｜AI Prompt — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/JimmyCarsttle/status/2117044013627035776）
 - 蒸汽朋克飞艇（云海黄昏） — 作者：JimmyAI｜AI Prompt — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README_zh.md （原帖：https://x.com/JimmyCarsttle/status/2115230937244168296）
 - 透明材质静物（玻璃/冰/水晶球） — 作者：Candy — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README_zh.md （原帖：https://x.com/CandyTravelight/status/2116409841254277478）
+- Tokyo It-Girl Mirror Selfie Prompt — 作者：JimmyAI｜AI Prompt — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/JimmyCarsttle/status/2118144960243572839）
+- Hilltop Cinematic Portrait at Dusk — 作者：Sophie — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/Itx_Sophie/status/2114323588077498554）
+- Madrid Golden Hour Fashion Editorial — 作者：Aiko💕 — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/LoveAiko2003/status/2118478523786760570）
+- Dragged-Shutter Flash Night Fashion — 作者：Super Prompts — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/superpromptspro/status/2117920088607117506）
+- Editorial Archery Fashion Photography Prompt — 作者：dreamy digital arts — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/dreamydigiarts/status/2119059798884823085）
+- Beach Portrait with Rose — 作者：dreamy digital arts — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/dreamydigiarts/status/2116364549934723475）
+- Elegant Night Portrait in Pink Satin Dress — 作者：Aiko💕 — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/LoveAiko2003/status/2113828387169116232）
+- 90s Action Heroine Noir Prompt — 作者：Dominus Pellissier — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/iamdomprompt/status/2112081503635067351）
+- GPT Image 2.5 与 Nano Banana 图书馆人像写实提示词 — 作者：JimmyAI｜AI Prompt — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README_zh.md （原帖：https://x.com/JimmyCarsttle/status/2115828745101828419）
 
-## GitHub · awesome-gpt-image-2（7 条）
+## GitHub · awesome-gpt-image-2（19 条）
 
 - 鹿斗篷银杏小径动漫少女 — 作者：Toudaiji — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/ISoBZrpOBM85706/status/2121422631304126591）
 - 蒸汽朋克机械师肖像 — 作者：Cosmic Cowboy — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/CosmicCowboyCDN/status/2123049585887138069）
@@ -50,6 +59,18 @@
 - 夜晚废弃公路桥下 — 作者：Hyogoku Rumi👾国際AIクリエイターアワード2026エントリー！（固定ツイ）❣️ — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/HYOGOKU_RUMI/status/2114337831913132372）
 - 屋顶男孩的四格漫画 — 作者：シオナイ — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/sion41754400/status/2122561347292647754）
 - 苔藓山谷玻璃香水瓶 — 作者：Dry Seven — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README_zh.md （原帖：https://x.com/plex233/status/2104727282690748464）
+- Photorealistic Red Cardigan Portrait Prompt for GPT Image 2 — 作者：Rubi — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/AIwithRubii/status/2124136460114956664）
+- Showa Retro Portrait of Woman in Floral Dress — 作者：いがぐりメタボ — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/Kmsbdd0GXBOcrXQ/status/2122650353510576594）
+- Elegant East Asian Woman Fashion Portrait — 作者：Aiza — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/AizaAi12/status/2123380215317676180）
+- Wadi Rum Desert Travel Portrait — 作者：Rubi — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/AIwithRubii/status/2121522846048678162）
+- Ultra-realistic Fashion Photography Prompt — 作者：Mano Malik — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/Arjmalick/status/2117482538239230039）
+- Elegant White Fashion Portrait with Fedora — 作者：Ayesha — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/AyeshaEvie/status/2117244630064415223）
+- Royal Blue Evening Gown Portrait Prompt — 作者：Ayesha — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/AyeshaEvie/status/2123411037718462564）
+- GPT Image 2 Fashion Portrait Prompt — 作者：Hania Ai — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/HaniaAi12/status/2122886883994746946）
+- Cozy Autumn Lifestyle Portrait Prompt for GPT Image 2 — 作者：Rubi — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/AIwithRubii/status/2122742391270723825）
+- Woman Holding Fluffy Cat — 作者：Anissa — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/SimplyAnnisa/status/2125523351976210925）
+- 韩式卧室人像与粉色吊带背心 — 作者：沧瑶 — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README_zh.md （原帖：https://x.com/CryY666666/status/2120184677873209619）
+- GPT Image 未来感礼服都市人像 — 作者：鱼哥 — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README_zh.md （原帖：https://x.com/MrGafish/status/2117149893399916637）
 
 ## GitHub · awesome-seedream-4.5（8 条）
 

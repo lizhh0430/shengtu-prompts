@@ -29,6 +29,7 @@ function block(label,text,key){
 }
 function card(p){
   var c=el('article','card');c.id='p-'+p.id;
+  if(p.preview&&/^images\/[\w.-]+$/.test(p.preview)){var fig=el('div','thumb');var img=document.createElement('img');img.src=p.preview;img.alt=p.title;img.setAttribute('loading','lazy');img.setAttribute('decoding','async');img.addEventListener('error',function(){fig.remove()});fig.appendChild(img);c.appendChild(fig)}
   c.appendChild(el('h2',null,p.title));
   var b=el('div','badges');
   if(p.category)b.appendChild(el('span','badge',p.category));
@@ -39,6 +40,7 @@ function card(p){
   if(p.params){var k=el('div','kv');k.appendChild(el('b',null,'参数：'));k.appendChild(document.createTextNode(p.params));c.appendChild(k)}
   if(p.model){var k2=el('div','kv');k2.appendChild(el('b',null,'模型：'));k2.appendChild(document.createTextNode(p.model));c.appendChild(k2)}
   if(p.style){var k3=el('div','kv');k3.appendChild(el('b',null,'风格：'));k3.appendChild(document.createTextNode(p.style));c.appendChild(k3)}
+  if(p.added)c.appendChild(el('div','note','收录日期：'+p.added));
   if(p.notes)c.appendChild(el('div','note','备注：'+p.notes));
   var s=el('div','src');
   var au=el('span');au.appendChild(document.createTextNode('作者：'));
@@ -47,8 +49,6 @@ function card(p){
   s.appendChild(link(p.source_url,'原始出处 ↗'));
   if(safeUrl(p.original_post))s.appendChild(link(p.original_post,'原帖 ↗'));
   c.appendChild(s);
-  var meta=[];if(p.source_site)meta.push('来源：'+p.source_site);if(p.license_or_share_note)meta.push(p.license_or_share_note);meta.push('收录于 '+p.added);
-  c.appendChild(el('div','lic',meta.join(' · ')));
   return c;
 }
 function match(p){
