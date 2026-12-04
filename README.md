@@ -1,1 +1,38 @@
-# shengtu-prompts
+# 生图提示词收集库
+
+从公开网页收集的 AI 生图提示词，目前共 77 条。每条都按来源页面的原文收录，并标注作者和原始出处。页面只收录文字，不转载原图。
+
+在线页面（开启 GitHub Pages 后）：https://lizhh0430.github.io/shengtu-prompts/
+
+## 使用
+
+打开 `index.html` 即可浏览。可以按分类、模型、风格、来源筛选，也可以搜索，提示词支持一键复制。
+
+数据在 `prompts.json`。本地预览：
+
+```bash
+python3 -m http.server 8000
+```
+
+然后打开 http://localhost:8000 。
+
+## 来源与许可
+
+提示词版权归原作者所有。使用时请保留署名，并打开各条的「原始出处」查看原帖和许可说明。
+
+主要来源：
+
+- [awesome-gpt4o-images](https://github.com/jamez-bondos/awesome-gpt4o-images)（CC BY 4.0）
+- [awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts)（CC BY 4.0）
+- [Awesome-Seedream-Four-Images](https://github.com/StevenQi7/Awesome-Seedream-Four-Images)
+- [awesome-seedream-4.5](https://github.com/YouMind-OpenLab/awesome-seedream-4.5)
+- [awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
+- [awesome-stable-diffusion-prompts](https://github.com/xutongbao/awesome-stable-diffusion-prompts)（Unlicense）
+- [Qwen-Image 官方博客](https://qwenlm.github.io/zh/blog/qwen-image/)
+- [Diffus 图库](https://www.diffus.me/)（页面未标注可复用许可，仅作学习参考）
+
+完整出处列表见 [sources.md](sources.md)。
+
+如果你是某条提示词的作者，希望修改或移除，请开 Issue。
+
+本站仅为学习与灵感参考的整理目录，与各模型厂商及原作者无隶属关系。

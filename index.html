@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生图提示词收集库 · 来自公开分享</title>
+<meta name="description" content="从公开网页收集的 AI 生图提示词，逐条标注作者与原始出处，可按分类、模型、风格搜索并一键复制。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>生图提示词收集库</h1>
+    <p class="lead">这里收集的是网友在公开网页上主动分享的 AI 生图提示词（GPT-4o、Nano Banana、即梦 Seedream、通义 Qwen-Image、Stable Diffusion、FLUX 等），每一条都标注了作者和原始出处。</p>
+    <p class="notice">⚠️ 提示词与示例的版权归原作者所有，本页只收录文字、不转载图片；请点击“原始出处”查看原帖与许可说明，使用时请保留署名。如果你是作者并希望移除某条内容，请联系页面维护者，会尽快处理。</p>
+    <p class="meta" id="meta"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="toolbar" aria-label="筛选">
+    <input id="q" type="search" placeholder="搜索标题、提示词、作者、风格…" autocomplete="off">
+    <select id="fCategory" aria-label="分类"><option value="">全部分类</option></select>
+    <select id="fModel" aria-label="模型"><option value="">全部模型</option></select>
+    <select id="fStyle" aria-label="风格"><option value="">全部风格标签</option></select>
+    <select id="fSource" aria-label="来源"><option value="">全部来源</option></select>
+    <label class="chk"><input id="fNeg" type="checkbox"> 仅看带负面提示词</label>
+    <button id="reset" type="button" class="ghost">重置</button>
+  </section>
+  <div class="chips" id="chips" aria-label="分类快捷"></div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <section id="grid" class="grid"></section>
+  <p id="empty" class="empty" hidden>没有符合条件的提示词，换个关键词试试。</p>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>数据见 <a href="prompts.json">prompts.json</a>。所有条目均按来源页面原文收录，未改写；中文/英文以来源页面语言为准（个别来源页面本身为译文，已在备注中说明）。</p>
+    <p>本站仅为学习与灵感参考的整理目录，与各模型厂商及原作者无隶属关系。</p>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="prompts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
