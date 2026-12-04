@@ -1,6 +1,6 @@
 # 生图提示词收集库
 
-从公开网页收集的 AI 生图提示词，目前共 150 条。每条都按来源页面的原文收录，并标注作者和原始出处。每条附一张来自原帖或来源页面的预览图（存放在 images/），仅作效果参考，版权归原作者。
+从公开网页收集的 AI 生图提示词，目前共 199 条。每条都按来源页面的原文收录，并标注作者和原始出处。每条附一张来自原帖或来源页面的预览图（存放在 images/），仅作效果参考，版权归原作者。
 
 在线页面（开启 GitHub Pages 后）：https://lizhh0430.github.io/shengtu-prompts/
 
@@ -35,6 +35,7 @@ python3 -m http.server 8000
 - [OpenAI gpt-image-1 官方示例（由 awesome-gpt4o-images 整理）](https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/gpt-image-1/gpt-image-1-en.md)
 - [Awesome-AI-Images-Prompts](https://github.com/dongyubin/Awesome-AI-Images-Prompts)（仓库未标注可复用许可，仅作学习参考）
 - [awesome-image-prompts](https://github.com/tejasashinde/awesome-image-prompts)（Apache 2.0）
+- [awesome-ai-image-prompts](https://github.com/devanshug2307/awesome-ai-image-prompts)（MIT）
 
 完整出处列表见 [sources.md](sources.md)。
 
