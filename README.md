@@ -1,6 +1,6 @@
 # 生图提示词收集库
 
-从公开网页收集的 AI 生图提示词，目前共 199 条。每条都按来源页面的原文收录，并标注作者和原始出处。每条附一张来自原帖或来源页面的预览图（存放在 images/），仅作效果参考，版权归原作者。
+从公开网页收集的 AI 生图提示词，目前共 299 条。每条都按来源页面的原文收录，并标注作者和原始出处。每条附一张来自原帖或来源页面的预览图（存放在 images/），仅作效果参考，版权归原作者。
 
 在线页面（开启 GitHub Pages 后）：https://lizhh0430.github.io/shengtu-prompts/
 
@@ -36,6 +36,12 @@ python3 -m http.server 8000
 - [Awesome-AI-Images-Prompts](https://github.com/dongyubin/Awesome-AI-Images-Prompts)（仓库未标注可复用许可，仅作学习参考）
 - [awesome-image-prompts](https://github.com/tejasashinde/awesome-image-prompts)（Apache 2.0）
 - [awesome-ai-image-prompts](https://github.com/devanshug2307/awesome-ai-image-prompts)（MIT）
+- [awesome-christmas-card-prompts](https://github.com/YouMind-OpenLab/awesome-christmas-card-prompts)（CC BY 4.0）
+- [awesome-seedream-5-pro-prompts](https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts)（CC BY 4.0）
+
+- [awesome-seedream-5.5-prompts](https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts)（CC BY 4.0）
+- [awesome-gpt-image-2.5-prompts](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)（CC BY 4.0）
+- [awesome-ai-image-video-prompts](https://github.com/nicklaunches/awesome-ai-image-video-prompts)（各条目带有原许可说明）
 
 完整出处列表见 [sources.md](sources.md)。
 

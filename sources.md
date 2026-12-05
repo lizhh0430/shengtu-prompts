@@ -21,7 +21,7 @@
 - 彩色矢量艺术城市海报 — 作者：@michaelrabone — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/README.md#cases-59 （原帖：https://x.com/michaelrabone/status/1913865394139316291）
 - 小红书封面 — 作者：@balconychy — https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/README.md#cases-22 （原帖：https://x.com/balconychy/status/1905507936526627078）
 
-## GitHub · awesome-nano-banana-pro-prompts（26 条）
+## GitHub · awesome-nano-banana-pro-prompts（43 条）
 
 - 复古胶片风人像 — 作者：dreamy digital arts — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/dreamydigiarts/status/2124337084575932832）
 - 海边写实人像 — 作者：Aynelle — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/aynellex/status/2123415106650611885）
@@ -49,8 +49,26 @@
 - Elegant Night Portrait in Pink Satin Dress — 作者：Aiko💕 — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/LoveAiko2003/status/2113828387169116232）
 - 90s Action Heroine Noir Prompt — 作者：Dominus Pellissier — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/iamdomprompt/status/2112081503635067351）
 - GPT Image 2.5 与 Nano Banana 图书馆人像写实提示词 — 作者：JimmyAI｜AI Prompt — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README_zh.md （原帖：https://x.com/JimmyCarsttle/status/2115828745101828419）
+- Premium liquid glass Bento grid product infographic with 8 modules — 作者：Mansi Sanghani — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/MansiSanghani1/status/2013550795224961492）
+- Watercolor map of Germany with labeled states — 作者：Florian Gallwitz — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/FlorianGallwitz/status/1991796624646091091）
+- Chalkboard-style AI news summary — 作者：ひでもん | AI開発@ニュース発信 — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/okknews/status/1992173611520868372）
+- Detailed mirror-selfie otaku room scene — 作者：宝玉 — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/dotey/status/1976485558319722711）
+- Edo-period Ukiyo-e reinterpretation of a modern scene — 作者：VoxcatAI — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/VoxcatAI/status/1995497350543110411）
+- Taj Mahal Construction Cinematic Documentary Scenes — 作者：Engr Shahzaib Malik — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/imzaibmalik/status/2117785897567674490）
+- Handwritten Memo Recipe Illustration — 作者：AI Guide-Note - 実務で使えるAI活用メディア — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/AIGuideNote/status/2098528281293381651）
+- Vintage Travel Journal Collage — 作者：Aniya Intelligence — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/aniyaintel/status/2093658819427741802）
+- Regional Cultural Atlas Poster — 作者：Gadgetify — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/Gdgtify/status/2093324721693868044）
+- Whimsical Coloring Page Illustration — 作者：Heather Green — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/heathergreen/status/2091812770274492604）
+- Strawberry Milkshake Product and Infographic — 作者：𝐌 — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/Strength04_X/status/2090665058980462697）
+- European Hamster Wildlife Photography — 作者：Heather Green — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/heathergreen/status/2086241045193339116）
+- Steam Locomotive Collapsing Bridge Storm — 作者：WeWant Mars — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/Madhuribhai/status/2097388333886546238）
+- Miniature Pop-up Book Diorama — 作者：Gadgetify — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/Gdgtify/status/2082221056652443680）
+- Whimsical Claymation Chameleon Scene — 作者：Heather Green — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/heathergreen/status/2096750301134881054）
+- Luxury Product Still Life Campaign — 作者：AI Guide-Note - 実務で使えるAI活用メディア — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/AIGuideNote/status/2097623415939076175）
+- Object-to-Building Transformation Prompt — 作者：Gadgetify — https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md （原帖：https://x.com/Gdgtify/status/2105051745303114040）
 
-## GitHub · awesome-gpt-image-2（19 条）
+
+## GitHub · awesome-gpt-image-2（32 条）
 
 - 鹿斗篷银杏小径动漫少女 — 作者：Toudaiji — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/ISoBZrpOBM85706/status/2121422631304126591）
 - 蒸汽朋克机械师肖像 — 作者：Cosmic Cowboy — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/CosmicCowboyCDN/status/2123049585887138069）
@@ -71,6 +89,20 @@
 - Woman Holding Fluffy Cat — 作者：Anissa — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/SimplyAnnisa/status/2125523351976210925）
 - 韩式卧室人像与粉色吊带背心 — 作者：沧瑶 — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README_zh.md （原帖：https://x.com/CryY666666/status/2120184677873209619）
 - GPT Image 未来感礼服都市人像 — 作者：鱼哥 — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README_zh.md （原帖：https://x.com/MrGafish/status/2117149893399916637）
+- VR Headset Exploded View Poster — 作者：wory＠ホッピング中 — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/wory37303852/status/2045925660401795478#reversed-0）
+- Illustrated City Food Map — 作者：皮皮特 — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/mm_zzm44854/status/2045861258520568230#reversed-1）
+- Momotaro Explainer Slide in Hybrid Style — 作者：やまもん — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/yammamon/status/2045778624092254603）
+- Minimalist White Appliance Poster Prompt — 作者：小小东 — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/xiaoxiaodong/status/2120876175656710416）
+- Personalized Palmistry Guide Infographic — 作者：露西的百宝箱 — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/Lucy_love_AI/status/2115276390832722382#reversed-0）
+- GPT Image 2 Hand-drawn Infographic Prompt — 作者：小小东 — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/xiaoxiaodong/status/2112841549046505677）
+- Quiet vs Abandoned Train Station Comparison — 作者：Human.exe — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/Human_exer/status/2111111073168269554#reversed-0）
+- Watercolor and Colored Pencil Children's Book Illustration Template — 作者：大龙 — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/JackieLiu_13/status/2120182176390037876）
+- Cinematic Fried Chicken Food Advertisement — 作者：Aaqib ali — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/akkiwani99_ali/status/2112468197828153506）
+- Olive Green Waxed Canvas Roll-Top Backpack — 作者：Sjolt — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/Sjolt_ai/status/2116516886154539478#reversed-0）
+- Weeping Angel Statue in Cemetery — 作者：Dreamkeeper — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/InchainAlice/status/2114100847210910023#reversed-0）
+- Gritty Midnight Convenience Store Magazine Cover — 作者：Tree.ai — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/dreamchyzw/status/2123287151563436061）
+- Giant MPD Robot Traffic Control — 作者：カーブミラー — https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md （原帖：https://x.com/kabumira862571/status/2122755620604625054）
+
 
 ## GitHub · awesome-seedream-4.5（8 条）
 
@@ -229,7 +261,7 @@
 - Giant Pencil Cityscape: Surreal Urban Construction — 作者：Aleena Amir — https://github.com/devanshug2307/awesome-ai-image-prompts/blob/main/README.md#127-giant-pencil-cityscape-surreal-urban-construction （原帖：https://x.com/aleenaamiir/status/2002937974993088841）
 - Japan City Life Anime Art: Urban Exploration & Travel — 作者：Yaseen Khan Gul — https://github.com/devanshug2307/awesome-ai-image-prompts/blob/main/README.md#131-japan-city-life-anime-art-urban-exploration-travel （原帖：https://x.com/YaseenK7212/status/2003481349936550002）
 
-## GitHub · awesome-midjourney-v7-example-prompts（续，14 条）
+## GitHub · awesome-midjourney-v7-example-prompts（续，21 条）
 
 - Editorial Fashion Portrait — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/photography.md#prompt-1-editorial-fashion-portrait
 - Cinematic Character Close-Up — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/photography.md#prompt-2-cinematic-character-close-up
@@ -245,4 +277,90 @@
 - 1970s Fantasy (Frazetta Style) — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/concept-art.md#prompt-3-1970s-fantasy-frazetta-style
 - Character Consistency Test — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/concept-art.md#prompt-4-character-consistency-test
 - Cyberpunk Character Design — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/concept-art.md#prompt-5-cyberpunk-character-design
+
+- Sustainable Forest Retreat — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/architecture.md#prompt-1-sustainable-forest-retreat
+- Adaptive Reuse Warehouse — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/architecture.md#prompt-2-adaptive-reuse-warehouse
+- Futuristic Vehicle 3D — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/3d-isometric.md#prompt-1-futuristic-vehicle-3d
+- Cute Isometric Room — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/3d-isometric.md#prompt-4-cute-isometric-room
+- Sneaker Floating Display — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/product-commercial.md#prompt-5-sneaker-floating-display
+- Geometric Light Refraction — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/abstract-artistic.md#prompt-2-geometric-light-refraction
+- Neon Sign Typography — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/text-typography.md#prompt-5-neon-sign-typography
+
+## GitHub · awesome-christmas-card-prompts（11 条）
+
+- Felt Appliqué Fox Cub — 作者：Jared Liu — https://github.com/YouMind-OpenLab/awesome-christmas-card-prompts/blob/main/README.md
+- Gingerbread Yoga Class Christmas Card — 作者：Jared Liu — https://github.com/YouMind-OpenLab/awesome-christmas-card-prompts/blob/main/README.md
+- Watercolor Snowy Cabin Landscape — 作者：Jared Liu — https://github.com/YouMind-OpenLab/awesome-christmas-card-prompts/blob/main/README.md
+- Vintage Travel Poster Winter Scene — 作者：Jared Liu — https://github.com/YouMind-OpenLab/awesome-christmas-card-prompts/blob/main/README.md
+- Nostalgic Toy Shop Window Scene — 作者：Jared Liu — https://github.com/YouMind-OpenLab/awesome-christmas-card-prompts/blob/main/README.md
+- Mid-Century Modern Christmas Card — 作者：Jared Liu — https://github.com/YouMind-OpenLab/awesome-christmas-card-prompts/blob/main/README.md
+- Cozy Watercolor Christmas Living Room — 作者：Jared Liu — https://github.com/YouMind-OpenLab/awesome-christmas-card-prompts/blob/main/README.md
+- Retro 1950s Christmas City Street — 作者：Jared Liu — https://github.com/YouMind-OpenLab/awesome-christmas-card-prompts/blob/main/README.md
+- Polar Bears under Aurora Borealis — 作者：Jared Liu — https://github.com/YouMind-OpenLab/awesome-christmas-card-prompts/blob/main/README.md
+- Paper Quilling Christmas Bells — 作者：Jared Liu — https://github.com/YouMind-OpenLab/awesome-christmas-card-prompts/blob/main/README.md
+- Art Deco Burgundy and Gold Card — 作者：Jared Liu — https://github.com/YouMind-OpenLab/awesome-christmas-card-prompts/blob/main/README.md
+
+## GitHub · awesome-seedream-5-pro-prompts（9 条）
+
+- Journalist Safety Facts And Figures — 作者：AtlasCloudAI — https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts/blob/main/README.md
+- Antarctica Qinling Station Expedition Chronicle — 作者：AtlasCloudAI — https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts/blob/main/README.md
+- Beginner Birdwatching Guide Infographic — 作者：AtlasCloudAI — https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts/blob/main/README.md
+- Why The Moon Turns Red — 作者：AtlasCloudAI — https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts/blob/main/README.md
+- Woman In Bustling Crowd — 作者：AtlasCloudAI — https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts/blob/main/README.md
+- Whimsical Horse Illustration — 作者：AtlasCloudAI — https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts/blob/main/README.md
+- Moon Maker's Workshop — 作者：AtlasCloudAI — https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts/blob/main/README.md
+- Retro IBM PC Setup — 作者：AtlasCloudAI — https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts/blob/main/README.md
+- 3D Papercraft Landmark Diorama Wallpaper — 作者：AtlasCloudAI — https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts/blob/main/README.md
+
+## GitHub · awesome-seedream-5.5-prompts（17 条）
+
+- White cat in a night bar, flash and Provia film — 作者：@ByteDance Seed — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#photography-01 （原帖：https://seed.bytedance.com/en/seedream5_5）
+- Lemon wall and purple door on a southern European corner — 作者：@ByteDance Seed — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#photography-03 （原帖：https://seed.bytedance.com/en/seedream5_5）
+- Golden building reflected in rain puddles — 作者：@ByteDance Seed — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#photography-06 （原帖：https://seed.bytedance.com/en/seedream5_5）
+- Donkey peering through a fence gap, ultra-wide — 作者：@ByteDance Seed — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#photography-08 （原帖：https://seed.bytedance.com/en/seedream5_5）
+- London shopfront at night with signs in three languages — 作者：@Dheepanratnam — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#photography-11 （原帖：https://x.com/Dheepanratnam/status/2119767938173387065）
+- Old fisherman mending a net at blue hour — 作者：@ahmetmertugrul — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#photography-13 （原帖：https://x.com/ahmetmertugrul/status/2119922071916757233）
+- Newspaper page "The Shakespeare Chronicle" — 作者：@ByteDance Seed — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#text-design-01 （原帖：https://seed.bytedance.com/en/seedream5_5）
+- Infographic poster "From Seed to Salad" — 作者：@ByteDance Seed — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#text-design-03 （原帖：https://seed.bytedance.com/en/seedream5_5）
+- Bilingual blue morpho butterfly infographic — 作者：@ByteDance Seed — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#text-design-04 （原帖：https://seed.bytedance.com/en/seedream5_5）
+- Swiss-style gig poster "Night Signal" — 作者：@Dheepanratnam — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#text-design-07 （原帖：https://x.com/Dheepanratnam/status/2119767938173387065）
+- Short-drama cover "第13层" in a dark hallway — 作者：@oran_ge — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#text-design-10 （原帖：https://x.com/oran_ge/status/2120037929615503812）
+- Gouache picture book: a cloud-sea glider workshop — 作者：@ByteDance Seed — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#illustration-characters-01 （原帖：https://seed.bytedance.com/en/seedream5_5）
+- Paper-quilling dancer with a rainbow umbrella — 作者：@yourPlugAI — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#illustration-characters-03 （原帖：https://x.com/yourPlugAI/status/2120176960999403776）
+- Turnaround sheet of a young physician in hanfu — 作者：@oran_ge — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#illustration-characters-04 （原帖：https://x.com/oran_ge/status/2120037929615503812）
+- Stop-motion style barn owl in a moonlit autumn forest with a gothic castle — 作者：@heathergreen — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#illustration-characters-12 （原帖：https://x.com/heathergreen/status/2124488074713260248）
+- Capybara in a striped scarf boating through a glowing mushroom cave — 作者：@heathergreen — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#illustration-characters-13 （原帖：https://x.com/heathergreen/status/2125575233457226095）
+- Graffiti collage poster about street printing — 作者：@ByteDance Seed — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#text-design-02 （原帖：https://seed.bytedance.com/en/seedream5_5）
+
+## GitHub · awesome-gpt-image-2.5-prompts（12 条）
+
+- Vertical Botanical Paper Art of Slender Woman — 作者：Ralph Nas — https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/blob/main/README.md#no-8-vertical-botanical-paper-art-of-slender-woman
+- Premium Coffee Bag Product Mockup — 作者：PoYo AI — https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/blob/main/README.md#no-14-premium-coffee-bag-product-mockup
+- Flooded Plain with Mismatched Reflection — 作者：Johnny Wang — https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/blob/main/README.md#no-26-flooded-plain-with-mismatched-reflection
+- Woman Among Dense Pink Flowering Branches — 作者：dreamy digital arts — https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/blob/main/README.md#no-32-woman-among-dense-pink-flowering-branches
+- Stylish Man in Cozy Evening Library — 作者：Abkr Sadiq — https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/blob/main/README.md#no-74-stylish-man-in-cozy-evening-library
+- Vintage Sailing Ship At Golden Sunset — 作者：KrishnaG — https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/blob/main/README.md#no-79-vintage-sailing-ship-at-golden-sunset
+- Hyper-Realistic Enamel Pin Collection — 作者：Mira — https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/blob/main/README.md#no-7-hyper-realistic-enamel-pin-collection
+- Dark SaaS Analytics Dashboard UI — 作者：PoYo AI — https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/blob/main/README.md#no-8-dark-saas-analytics-dashboard-ui
+- Product Shot with Perimeter Ingredients — 作者：Loriel.AI — https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/blob/main/README.md#no-29-product-shot-with-perimeter-ingredients
+- Grid of Identical Coffee Menu Posters — 作者：Loriel.AI — https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/blob/main/README.md#no-30-grid-of-identical-coffee-menu-posters
+- Dramatic Literary Propaganda Wall Covers — 作者：Gadgetify — https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/blob/main/README.md#no-49-dramatic-literary-propaganda-wall-covers
+- Technical Exploded View Grid — 作者：Gadgetify — https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts/blob/main/README.md#no-54-technical-exploded-view-grid
+
+## GitHub · awesome-ai-image-video-prompts（14 条）
+
+- Marble flower goddess sculpture editorial poster with red typography — 作者：Comfy Org — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#marble-flower-goddess-sculpture-editorial-poster-with-red-typography （原帖：https://github.com/Comfy-Org/workflow_templates/blob/main/templates/api_qwen3_t2i.json）
+- Macro oil painting of a girl with a large black flower — 作者：Comfy Org — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#macro-oil-painting-of-a-girl-with-a-large-black-flower （原帖：https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_qwen_image_union_control_lora.json）
+- Chocolate layer cake with a slice cut out — 作者：jiachengcui888 — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#chocolate-layer-cake-with-a-slice-cut-out （原帖：https://huggingface.co/datasets/jiachengcui888/zimage-turbo-reference）
+- Lilac-breasted roller perched on a zebra — 作者：jiachengcui888 — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#lilac-breasted-roller-perched-on-a-zebra （原帖：https://huggingface.co/datasets/jiachengcui888/zimage-turbo-reference）
+- Limestone cave with stalactites — 作者：jiachengcui888 — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#limestone-cave-with-stalactites （原帖：https://huggingface.co/datasets/jiachengcui888/zimage-turbo-reference）
+- Boy performing a skateboard trick in an oil painting style — 作者：Comfy Org — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#boy-performing-a-skateboard-trick-in-an-oil-painting-style （原帖：https://github.com/Comfy-Org/workflow_templates/blob/main/templates/api_recraft_image_gen_with_color_control.json）
+- Ornate magical academy crest with a mystical dragon emblem — 作者：Comfy Org — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#ornate-magical-academy-crest-with-a-mystical-dragon-emblem （原帖：https://github.com/Comfy-Org/workflow_templates/blob/main/templates/api_recraft_vector_gen.json）
+- Brass monocle with a glowing green radar lens — 作者：J1MSKY / The Mind Expansion Network — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#brass-monocle-with-a-glowing-green-radar-lens （原帖：https://huggingface.co/datasets/TheMindExpansionNetwork/dream-network-prop-3d-assets）
+- Retro chrome microphone in a glowing ring mount — 作者：J1MSKY / The Mind Expansion Network — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#retro-chrome-microphone-in-a-glowing-ring-mount （原帖：https://huggingface.co/datasets/TheMindExpansionNetwork/dream-network-prop-3d-assets）
+- Brutalist concrete interior with a shaft of light — 作者：Black Forest Labs — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#brutalist-concrete-interior-with-a-shaft-of-light （原帖：https://github.com/black-forest-labs/flux-3-image-klein/tree/main/examples/base_vs_distilled）
+- Dutch-style still life with bread, lemons and pewter — 作者：Black Forest Labs — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#dutch-style-still-life-with-bread-lemons-and-pewter （原帖：https://github.com/black-forest-labs/flux-3-image-klein/tree/main/examples/base_vs_distilled）
+- Indigo woodblock print of a bridge in the rain — 作者：Black Forest Labs — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#indigo-woodblock-print-of-a-bridge-in-the-rain （原帖：https://github.com/black-forest-labs/flux-3-image-klein/tree/main/examples/base_vs_distilled）
+- Abandoned building by a lake under a neon night sky — 作者：Rapidata — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#abandoned-building-by-a-lake-under-a-neon-night-sky （原帖：https://huggingface.co/datasets/Rapidata/Flux-2-pro_t2i_human_preference）
+- Black and white city street with one red double-decker bus — 作者：Rapidata — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#black-and-white-city-street-with-one-red-double-decker-bus （原帖：https://huggingface.co/datasets/Rapidata/Flux-2-pro_t2i_human_preference）
 
