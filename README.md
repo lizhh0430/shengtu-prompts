@@ -1,6 +1,6 @@
 # 生图提示词收集库
 
-从公开网页收集的 AI 生图提示词，目前共 299 条。每条都按来源页面的原文收录，并标注作者和原始出处。每条附一张来自原帖或来源页面的预览图（存放在 images/），仅作效果参考，版权归原作者。
+从公开网页收集的 AI 生图提示词，目前共 399 条。每条都按来源页面的原文收录，并标注作者和原始出处。每条附一张来自原帖或来源页面的预览图（存放在 images/），仅作效果参考，版权归原作者。
 
 在线页面（开启 GitHub Pages 后）：https://lizhh0430.github.io/shengtu-prompts/
 
@@ -42,6 +42,13 @@ python3 -m http.server 8000
 - [awesome-seedream-5.5-prompts](https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts)（CC BY 4.0）
 - [awesome-gpt-image-2.5-prompts](https://github.com/AtlasCloudAI/awesome-gpt-image-2.5-prompts)（CC BY 4.0）
 - [awesome-ai-image-video-prompts](https://github.com/nicklaunches/awesome-ai-image-video-prompts)（各条目带有原许可说明）
+
+- [Awesome-Nano-Banana-2-prompt](https://github.com/EvoLinkAI/Awesome-Nano-Banana-2-prompt)（CC BY 4.0）
+
+- [awesome-seedream-5-pro-prompts (Pixmind-io)](https://github.com/Pixmind-io/awesome-seedream-5-pro-prompts)（MIT）
+- [awesome-gpt-image-2-prompts](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)（CC BY 4.0）
+- [awesome-h3-image-prompts](https://github.com/chaojieY26/awesome-h3-image-prompts)（CC BY 4.0）
+- [awesome-seedream-5.5-prompts (BeatAPI)](https://github.com/BeatAPI/awesome-seedream-5.5-prompts)（BeatAPI 文档 MIT；第三方条目权利仍归原作者）
 
 完整出处列表见 [sources.md](sources.md)。
 
