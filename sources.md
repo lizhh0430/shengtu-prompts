@@ -479,3 +479,154 @@
 - Botanist in a Victorian glasshouse — 作者：Seedream Studio — https://github.com/BeatAPI/awesome-seedream-5-5-prompts/blob/main/README.md#botanist-in-a-victorian-glasshouse
 - Glacier valley sunrise — 作者：Seedream Studio — https://github.com/BeatAPI/awesome-seedream-5-5-prompts/blob/main/README.md#glacier-valley-sunrise
 
+## GitHub · awesome-gpt-image-2.6-prompts（12 条）
+
+- Realistic fishing-boat sailor portrait — 作者：OpenAI — https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/README.md#source-case-docs-sailor （原帖：https://developers.openai.com/api/docs/guides/image-prompting#control-style-and-lighting）
+- Coffee-machine process diagram — 作者：OpenAI — https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/README.md#source-case-docs-coffee-diagram （原帖：https://developers.openai.com/api/docs/guides/image-prompting#explain-a-process-visually）
+- Streetwear advertisement typography — 作者：OpenAI — https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/README.md#source-case-docs-streetwear （原帖：https://developers.openai.com/api/docs/guides/image-prompting#render-exact-text）
+- Four-panel pet comic — 作者：OpenAI — https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/README.md#source-case-docs-pet-comic （原帖：https://developers.openai.com/api/docs/guides/image-prompting#turn-a-story-into-a-comic-strip）
+- Cellular respiration teaching visual — 作者：OpenAI — https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/README.md#source-case-docs-cell-respiration （原帖：https://developers.openai.com/api/docs/guides/image-prompting#create-scientific-and-educational-visuals）
+- Toy airplane packaging — 作者：OpenAI — https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/README.md#source-case-docs-toy-package （原帖：https://developers.openai.com/api/docs/guides/image-prompting#design-collectible-merchandise）
+- Watchmaker underwater macro test — 作者：neom (Hacker News) — https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/README.md#source-case-community-hn-watchmaker （原帖：https://news.ycombinator.com/item?id=50373686）
+- Woman in light blue sweatshirt before polaroid wall — 作者：AIwithSarah_ — https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/README.md#source-case-social-90s-film-snapshot-woman （原帖：https://x.com/AIwithSarah_/status/2118202866448077182）
+- Glowing cyan poetry and equations on wet skin — 作者：iamsofiaijaz — https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/README.md#source-case-social-cyan-poetry-wet-portrait （原帖：https://x.com/iamsofiaijaz/status/2118561513879507399）
+- Woman seated in moonlit lake water — 作者：sandmrk — https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/README.md#source-case-social-moonlit-lake-hanfu-portrait （原帖：https://x.com/sandmrk/status/2118269430014599535）
+- Seated hanfu woman by lotus pond at sunset — 作者：fengnian_ai — https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/README.md#source-case-social-seated-hanfu-woman-lotus-pond （原帖：https://x.com/fengnian_ai/status/2118386725676552194）
+- Everyday objects transformed by coronal light trails — 作者：DeepBlueX0 — https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/README.md#source-case-social-perfume-dancer-light-trails （原帖：https://x.com/DeepBlueX0/status/2118527529208455403）
+
+## GitHub · awesome-midjourney-v9-prompts (BeatAPI)（8 条）
+
+- Pug Sitting Still Busy Subway Train While — 作者：@michaelrabone — https://github.com/BeatAPI/awesome-midjourney-v9-prompts/blob/main/prompts/mj-pug-sitting-still-busy-subway-train-while.md
+- Version 2 Lovecraftian Moth Based Emperor Moth — 作者：@michaelrabone — https://github.com/BeatAPI/awesome-midjourney-v9-prompts/blob/main/prompts/mj-version-2-lovecraftian-moth-based-emperor-moth.md
+- Majestic Chestnut Horse Beneath Storm Clouds Open — 作者：@JasonHeatony7 — https://github.com/BeatAPI/awesome-midjourney-v9-prompts/blob/main/prompts/mj-majestic-chestnut-horse-beneath-storm-clouds-open.md
+- Adorable Fluffy Cat Lounging Sunbeam Windowsill Saturday — 作者：@JasonHeatony7 — https://github.com/BeatAPI/awesome-midjourney-v9-prompts/blob/main/prompts/mj-adorable-fluffy-cat-lounging-sunbeam-windowsill-saturday.md
+- Mesmerizing Da De Los Muertos Celebration Unfolding — 作者：@JasonHeatony7 — https://github.com/BeatAPI/awesome-midjourney-v9-prompts/blob/main/prompts/mj-mesmerizing-da-de-los-muertos-celebration-unfolding.md
+- Colossal Cosmic Eye Floating Above Surreal Fantasy — 作者：@NeoSynthVision — https://github.com/BeatAPI/awesome-midjourney-v9-prompts/blob/main/prompts/mj-colossal-cosmic-eye-floating-above-surreal-fantasy.md
+- Secluded Waterfall Cascading Into Moss Covered Pool — 作者：@deebeeeff — https://github.com/BeatAPI/awesome-midjourney-v9-prompts/blob/main/prompts/mj-secluded-waterfall-cascading-into-moss-covered-pool.md
+- Object Faberge Egg Material Jewels Precious Metals — 作者：@deebeeeff — https://github.com/BeatAPI/awesome-midjourney-v9-prompts/blob/main/prompts/mj-object-faberge-egg-material-jewels-precious-metals.md
+
+## GitHub · awesome-nano-banana-3-prompts (BeatAPI)（9 条）
+
+- Yellow staircase and emerald dress — 作者：Google DeepMind — https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/nb21-yellow-staircase.md
+- Circular concrete stairwell portrait — 作者：@ChillaiKalan__ — https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/nb21-circular-stairwell.md
+- Viennese café brass clock reading 4:37 — 作者：@EmilioSchwaiger — https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/nb21-vienna-clock.md
+- ABC of Jobs illustrated poster — 作者：@LamarMandrews — https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/nbpro-abc-of-jobs.md
+- Deconstructed Ayam Geprek infographic — 作者：@woleswoosh — https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/nbpro-ayam-geprek.md
+- Vintage Style Illustration Depicts Surreal Scene Cat — 作者：@heathergreen — https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/nb-vintage-style-illustration-depicts-surreal-scene-cat.md
+- Nanobanana Org 1419 Forest Clearing Watercolor Volumetric Lighting — 作者：@nanobanana.org — https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/nb-nanobanana-org-1419-forest-clearing-watercolor-volumetric-lig.md
+- Nanobanana Org 1412 Quantum Mechanics Concepts Diorama — 作者：@nanobanana.org — https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/nb-nanobanana-org-1412-quantum-mechanics-concepts-diorama.md
+- Nanobanana Org 1112 Brutalist Concrete Museum Interior Accent Sculpture — 作者：@nanobanana.org — https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/nb-nanobanana-org-1112-brutalist-concrete-museum-interior-accent.md
+
+## GitHub · awesome-midjourney-v7-example-prompts（续，8 条）
+
+- Ocean Wave Barrel — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/nature-landscape.md#2-ocean-wave-barrel
+- Cherry Blossom Path — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/nature-landscape.md#5-cherry-blossom-path
+- Low Angle Hero Shot — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/cinematic.md#4-low-angle-hero-shot
+- Push-In Coffee Craft — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/cinematic.md#5-push-in-coffee-craft
+- Noir Detective Scene — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/cinematic.md#6-noir-detective-scene
+- Manga Action Panel — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/anime-illustration.md#prompt-5-manga-action-panel
+- Glitch Art Portrait — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/abstract-artistic.md#prompt-6-glitch-art-portrait
+- Interior Design Moodboard — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/text-typography.md#prompt-3-interior-design-moodboard
+
+## GitHub · awesome-h3-image-prompts（续，4 条）
+
+- Ruined lighthouse on a rocky island — 作者：h3-image.co — https://github.com/chaojieY26/awesome-h3-image-prompts/blob/main/README.md#ruined-lighthouse-on-a-rocky-island
+- Handwritten recipe card — 作者：h3-image.co — https://github.com/chaojieY26/awesome-h3-image-prompts/blob/main/README.md#handwritten-recipe-card
+- Knolling flat-lay of a film camera — 作者：h3-image.co — https://github.com/chaojieY26/awesome-h3-image-prompts/blob/main/README.md#knolling-flat-lay-of-a-film-camera
+- Song-dynasty landscape with an inscribed poem — 作者：h3-image.co — https://github.com/chaojieY26/awesome-h3-image-prompts/blob/main/README.md#song-dynasty-landscape-with-an-inscribed-poem
+
+## GitHub · awesome-seedream-5.5-prompts (BeatAPI)（续，2 条）
+
+- Ramen menu with bilingual text — 作者：SpicyAPI Engineering — https://github.com/BeatAPI/awesome-seedream-5-5-prompts/blob/main/README.md#ramen-menu-with-bilingual-text
+- Backlit meadow portrait — 作者：Seedream Studio — https://github.com/BeatAPI/awesome-seedream-5-5-prompts/blob/main/README.md#backlit-meadow-portrait
+
+## GitHub · awesome-seedream-5.5-prompts（续，1 条）
+
+- Over-the-shoulder glance on a subway escalator — 作者：@johnAGI168 — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#photography-15 （原帖：https://x.com/johnAGI168/status/2120363733713039575）
+
+## GitHub · awesome-ai-image-video-prompts（续，2 条）
+
+- Elderly man with silver dreadlocks — 作者：k-mktr — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#elderly-man-with-silver-dreadlocks （原帖：https://huggingface.co/datasets/k-mktr/z-image-examples）
+- Abandoned greenhouse overgrown with jungle in rainy mist — 作者：Luka (HF luka0x12 / github Luka12-dev) — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#abandoned-greenhouse-overgrown-with-jungle-in-rainy-mist （原帖：https://huggingface.co/datasets/luka0x12/Liminal-Dreamcore-1K）
+
+## GitHub · Awesome-gpt-image-2-prompts-and-skills（4 条）
+
+- Autumn staircase Zen wallpaper poster — 作者：@liyue_ai — https://github.com/imagineVid/Awesome-gpt-image-2-prompts-and-skills/blob/main/README.md#prompt-57 （原帖：https://x.com/liyue_ai/status/2075456342589096113）
+- Goldfish lantern Zen wallpaper poster — 作者：@liyue_ai — https://github.com/imagineVid/Awesome-gpt-image-2-prompts-and-skills/blob/main/README.md#prompt-63 （原帖：https://x.com/liyue_ai/status/2075873741855445167）
+- Vintage overland expedition poster — 作者：Anissa — https://github.com/imagineVid/Awesome-gpt-image-2-prompts-and-skills/blob/main/README.md#prompt-79 （原帖：https://x.com/SimplyAnnisa/status/2076516504439521529）
+- Papercraft destination emerging from a travel tablet — 作者：@codewithhajra — https://github.com/imagineVid/Awesome-gpt-image-2-prompts-and-skills/blob/main/README.md#prompt-83 （原帖：https://x.com/codewithhajra/status/2079926840332878187）
+
+## GitHub · awesome-gpt-image-2.6-prompts (tong0619453646-dev)（14 条）
+
+- 居家捧茶杯人像 — 作者：@v3rt0x_ — https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/prompts/portrait-photography.md#portrait-photography-03 （原帖：https://x.com/v3rt0x_/status/2118147596891901957）
+- 街头时尚特写 — 作者：@Goodmanprotocol — https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/prompts/portrait-photography.md#portrait-photography-08 （原帖：https://x.com/Goodmanprotocol/status/2118925189329420653）
+- 禅意纸鹤封面 — 作者：@liyue_ai — https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/prompts/posters-typography.md#posters-typography-07 （原帖：https://x.com/liyue_ai/status/2118229801660264527）
+- 瑞士风滑雪杂志海报 — 作者：@Goodmanprotocol — https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/prompts/posters-typography.md#posters-typography-09 （原帖：https://x.com/Goodmanprotocol/status/2119083132691615772）
+- 超大字母双重曝光地标海报 — 作者：@Aiwithkami — https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/prompts/posters-typography.md#posters-typography-39 （原帖：https://x.com/Aiwithkami/status/2125476933056217417）
+- 手绘线稿城市旅行海报 — 作者：@Aiwithkami — https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/prompts/posters-typography.md#posters-typography-41 （原帖：https://x.com/Aiwithkami/status/2124401464932184540）
+- 粉彩水彩天际线明信片 — 作者：@Naiknelofar788 — https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/prompts/posters-typography.md#posters-typography-42 （原帖：https://x.com/Naiknelofar788/status/2124723328414048351）
+- 纸雕质感美妆杂志封面 — 作者：@sipteaandcoffee — https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/prompts/posters-typography.md#posters-typography-43 （原帖：https://x.com/sipteaandcoffee/status/2124234296877809889）
+- 大眼可爱 3D 角色肖像 — 作者：@oggii_0 — https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/prompts/characters-stickers.md#characters-stickers-17 （原帖：https://x.com/oggii_0/status/2122186361193341356）
+- 19 世纪火龙果植物水彩图版 — 作者：@sipteaandcoffee — https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/prompts/illustration-3d.md#illustration-3d-63 （原帖：https://x.com/sipteaandcoffee/status/2123882892279349442）
+- 定格微缩伦敦城市模型 — 作者：@Goodmanprotocol — https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/prompts/illustration-3d.md#illustration-3d-64 （原帖：https://x.com/Goodmanprotocol/status/2120887954801635549）
+- 全球碳循环剖面图 — 作者：Yila-AI (CC BY 4.0) — https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/prompts/infographics-ui.md#infographics-ui-38 （原帖：https://github.com/Yila-AI/awesome-scientific-figure-prompts/blob/main/gallery/earth-environment/carbon-cycle-en.jpg）
+- 纸雕夺冠场景 — 作者：OpenAI — https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/prompts/illustration-3d.md#illustration-3d-01 （原帖：https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#compare-complexity）
+- 旧泰迪熊圣诞贺卡 — 作者：OpenAI — https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/prompts/posters-typography.md#posters-typography-05 （原帖：https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6#design-a-holiday-card）
+
+## GitHub · Awesome-seedream-5-pro-prompts-and-skills（8 条）
+
+- 雪景特写人像 — 作者：@rovvmut_ — https://github.com/imagineVid/Awesome-seedream-5-pro-prompts-and-skills/blob/main/README.md#prompt-134 （原帖：https://x.com/rovvmut_/status/2075619983837831390）
+- ICON 时尚杂志封面 — 作者：@iamrealsnow — https://github.com/imagineVid/Awesome-seedream-5-pro-prompts-and-skills/blob/main/README.md#prompt-136 （原帖：https://x.com/iamrealsnow/status/2075797065427529769）
+- 复古电脑桌上的松鼠 — 作者：@heathergreen — https://github.com/imagineVid/Awesome-seedream-5-pro-prompts-and-skills/blob/main/README.md#prompt-139 （原帖：https://x.com/heathergreen/status/2076094185149730904）
+- 午后街拍人像 — 作者：@johnAGI168 — https://github.com/imagineVid/Awesome-seedream-5-pro-prompts-and-skills/blob/main/README.md#prompt-83 （原帖：https://x.com/johnAGI168/status/2075228822887157932）
+- 山巅天狐 — 作者：@frametheory058 — https://github.com/imagineVid/Awesome-seedream-5-pro-prompts-and-skills/blob/main/README.md#prompt-141 （原帖：https://x.com/frametheory058/status/2076341429350404486）
+- 冰湖上的 ethereal 图书管理员 — 作者：@Zubnet — https://github.com/imagineVid/Awesome-seedream-5-pro-prompts-and-skills/blob/main/README.md#prompt-91 （原帖：https://x.com/Zubnet/status/2075295691652415799）
+- 逆光喂猫街拍 — 作者：@DeepBlueAIX — https://github.com/imagineVid/Awesome-seedream-5-pro-prompts-and-skills/blob/main/README.md#prompt-92 （原帖：https://x.com/DeepBlueAIX/status/2075062633666089004）
+- 克制水彩城市写生 — 作者：@ZaraIrahh — https://github.com/imagineVid/Awesome-seedream-5-pro-prompts-and-skills/blob/main/README.md#prompt-150 （原帖：https://x.com/ZaraIrahh/status/2078405764910043477）
+
+## GitHub · awesome-h3-image-prompts（续，7 条）
+
+- 中英对照面馆招牌 — 作者：h3-image.co — https://github.com/chaojieY26/awesome-h3-image-prompts/blob/main/README.md#english-chinese-noodle-shop-sign
+- 咖啡袋包装标签 — 作者：h3-image.co — https://github.com/chaojieY26/awesome-h3-image-prompts/blob/main/README.md#coffee-bag-packaging-label
+- 居家抓拍 — 作者：h3-image.co — https://github.com/chaojieY26/awesome-h3-image-prompts/blob/main/README.md#candid-at-home-snapshot
+- 水下光柱 — 作者：h3-image.co — https://github.com/chaojieY26/awesome-h3-image-prompts/blob/main/README.md#underwater-light-shafts
+- 成语水墨画 — 作者：h3-image.co — https://github.com/chaojieY26/awesome-h3-image-prompts/blob/main/README.md#idiom-as-an-ink-painting
+- 大门春联 — 作者：h3-image.co — https://github.com/chaojieY26/awesome-h3-image-prompts/blob/main/README.md#spring-couplets-on-a-front-door
+- 铁匠铺资产展示板 — 作者：h3-image.co — https://github.com/chaojieY26/awesome-h3-image-prompts/blob/main/README.md#blacksmiths-forge-asset-showcase-sheet
+
+## GitHub · awesome-seedream-5.5-prompts (BeatAPI)（续，3 条）
+
+- 拉面猫贴纸 — 作者：Seedream Studio — https://github.com/BeatAPI/awesome-seedream-5-5-prompts/blob/main/README.md#ramen-cat-sticker
+- 天气图标组 — 作者：Seedream Studio — https://github.com/BeatAPI/awesome-seedream-5-5-prompts/blob/main/README.md#weather-icon-grid
+- 手冲咖啡产品场景 — 作者：Seedream Studio — https://github.com/BeatAPI/awesome-seedream-5-5-prompts/blob/main/README.md#pour-over-coffee-product-scene
+
+## GitHub · awesome-seedream-5.5-prompts（续，4 条）
+
+- 阴天泥土路旁靠着旧皮卡的年轻女子 — 作者：@saniaspeaks_ — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#photography-29 （原帖：https://x.com/saniaspeaks_/status/2122667263375425682）
+- 波西米亚外套逆光人像 — 作者：@saniaspeaks_ — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#photography-30 （原帖：https://x.com/saniaspeaks_/status/2124486102765515093）
+- 圣诞亚克力立牌与播放器界面 — 作者：@BytePlus ModelArk — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#transparent-assets-06 （原帖：https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5#transparent-background）
+- 琥珀色香水瓶透明素材 — 作者：@Dheepanratnam — https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README.md#transparent-assets-09 （原帖：https://x.com/Dheepanratnam/status/2119775195573481859）
+
+## GitHub · awesome-midjourney-v7-example-prompts（续，3 条）
+
+- 像素风奇幻场景 — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/3d-isometric.md#prompt-3-pixel-art-fantasy
+- 数字分形图案 — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/abstract-artistic.md#prompt-5-digital-fractal-art
+- 时尚品牌 Lookbook — 作者：Pixmind-io — https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/text-typography.md#prompt-4-fashion-brand-lookbook
+
+## GitHub · awesome-ai-image-prompts (CoderLim)（6 条）
+
+- 化妆品产品摄影 — 作者：@Fujimoto_hina — https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/generation/products.md#freestylefly-case-313 （原帖：https://x.com/Fujimoto_hina/status/2027903683154088431）
+- 复古迷你橡皮包装 — 作者：@ZetoGroovin — https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/generation/products.md#freestylefly-case-462 （原帖：https://x.com/ZetoGroovin/status/2058408514247410003）
+- 成都手绘美食地图 — 作者：@Panda20230902 — https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/generation/travel.md#freestylefly-case-274 （原帖：https://x.com/Panda20230902/status/2045396918965285111）
+- 裂痕中的水墨山水 — 作者：@liyue_ai — https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/generation/travel.md#freestylefly-case-279 （原帖：https://x.com/liyue_ai/status/2045368305079447853）
+- 博斯普鲁斯夜市摊 — 作者：@ozansihay — https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/generation/travel.md#evolink-travel-journals-case-198 （原帖：https://x.com/ozansihay/status/2107544398531637407）
+- 曼哈顿公园水彩旅行插画 — 作者：@Taaruk_ — https://github.com/CoderLim/awesome-ai-image-prompts/blob/main/generation/travel.md#freestylefly-case-523 （原帖：https://x.com/Taaruk_/status/2090307485374578755）
+
+## GitHub · awesome-ai-image-video-prompts（续，5 条）
+
+- 航拍绿色海岸与碧蓝海水 — 作者：Rapidata — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#aerial-view-of-a-green-coastline-and-turquoise-sea （原帖：https://huggingface.co/datasets/Rapidata/bananamark-dataset）
+- 雾林里拉手风琴的浣熊和不以为然的狐狸 — 作者：Thomas B. Sweet (Saguna Anthroness) / Anthro Entertainment LLC — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#raccoon-accordion-player-and-an-unimpressed-fox-in-a-misty-forest （原帖：https://archive.org/details/oom-pa-pa-gloom）
+- 夜间复古酒店门口与行李员 — 作者：Comfy Org — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#retro-hotel-entrance-with-bellhop-at-night （原帖：https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_flux3_klein_distilled_t2i.json）
+- 混凝土桥下拉伸的女运动员 — 作者：Comfy Org — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#female-athlete-stretching-under-a-concrete-bridge （原帖：https://github.com/Comfy-Org/workflow_templates/blob/main/templates/api_recraft_v4_1_flash_t2i.json）
+- 挤上城市公交的羊驼们 — 作者：Google Gemini cookbook team — https://github.com/nicklaunches/awesome-ai-image-video-prompts/blob/main/prompts/ai-art-prompts.md#llamas-riding-a-crowded-city-bus （原帖：https://github.com/google-gemini/cookbook/blob/89fe4a0f98/quickstarts/Get_Started_Nano_Banana.ipynb）
+

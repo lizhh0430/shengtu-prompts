@@ -1,6 +1,6 @@
 # 生图提示词收集库
 
-从公开网页收集的 AI 生图提示词，目前共 399 条。每条都按来源页面的原文收录，并标注作者和原始出处。每条附一张来自原帖或来源页面的预览图（存放在 images/），仅作效果参考，版权归原作者。
+从公开网页收集的 AI 生图提示词，目前共 499 条。每条都按来源页面的原文收录，并标注作者和原始出处。每条附一张来自原帖或来源页面的预览图（存放在 images/），仅作效果参考，版权归原作者。
 
 在线页面（开启 GitHub Pages 后）：https://lizhh0430.github.io/shengtu-prompts/
 
@@ -49,6 +49,17 @@ python3 -m http.server 8000
 - [awesome-gpt-image-2-prompts](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts)（CC BY 4.0）
 - [awesome-h3-image-prompts](https://github.com/chaojieY26/awesome-h3-image-prompts)（CC BY 4.0）
 - [awesome-seedream-5.5-prompts (BeatAPI)](https://github.com/BeatAPI/awesome-seedream-5.5-prompts)（BeatAPI 文档 MIT；第三方条目权利仍归原作者）
+
+- [awesome-gpt-image-2.6-prompts](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts)（仓库代码 MIT；案例来自官方文档或社区并署名原作者）
+- [awesome-midjourney-v9-prompts (BeatAPI)](https://github.com/BeatAPI/awesome-midjourney-v9-prompts)（BeatAPI 文档常见 MIT 标注；第三方条目权利仍归原作者）
+- [awesome-nano-banana-3-prompts (BeatAPI)](https://github.com/BeatAPI/awesome-nano-banana-3-prompts)（BeatAPI 文档常见 MIT 标注；第三方条目权利仍归原作者）
+- [Awesome-gpt-image-2-prompts-and-skills](https://github.com/imagineVid/Awesome-gpt-image-2-prompts-and-skills)（CC BY 4.0）
+
+- [awesome-gpt-image-2.6-prompts (tong0619453646-dev)](https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts)（CC BY 4.0）
+
+- [Awesome-seedream-5-pro-prompts-and-skills](https://github.com/imagineVid/Awesome-seedream-5-pro-prompts-and-skills)（CC BY 4.0）
+
+- [awesome-ai-image-prompts (CoderLim)](https://github.com/CoderLim/awesome-ai-image-prompts)（上游条目许可见该仓库 SOURCES.md；第三方提示词与图片权利仍归原作者）
 
 完整出处列表见 [sources.md](sources.md)。
 
