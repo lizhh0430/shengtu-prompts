@@ -1,6 +1,6 @@
 # 生图提示词收集库
 
-从公开网页收集的 AI 生图提示词，目前共 499 条。每条都按来源页面的原文收录，并标注作者和原始出处。每条附一张来自原帖或来源页面的预览图（存放在 images/），仅作效果参考，版权归原作者。
+从公开网页收集的 AI 生图提示词，目前共 606 条。每条都按来源页面的原文收录，并标注作者和原始出处。每条附一张来自原帖或来源页面的预览图（存放在 images/），仅作效果参考，版权归原作者。
 
 在线页面（开启 GitHub Pages 后）：https://lizhh0430.github.io/shengtu-prompts/
 
@@ -60,6 +60,20 @@ python3 -m http.server 8000
 - [Awesome-seedream-5-pro-prompts-and-skills](https://github.com/imagineVid/Awesome-seedream-5-pro-prompts-and-skills)（CC BY 4.0）
 
 - [awesome-ai-image-prompts (CoderLim)](https://github.com/CoderLim/awesome-ai-image-prompts)（上游条目许可见该仓库 SOURCES.md；第三方提示词与图片权利仍归原作者）
+
+- [awesome-nano-banana-2.1-prompts (tong0619453646-dev)](https://github.com/tong0619453646-dev/awesome-nano-banana-2.1-prompts)（CC BY 4.0；提示词与示例图归原作者）
+
+- [awesome-gpt-image-2-prompts (HiAPI)](https://github.com/HiAPIAI/awesome-gpt-image-2-prompts)（HiAPI 自有部分 CC BY 4.0；提示词与示例图权利仍归原作者）
+
+- [awesome-image-prompts (ai-moge)](https://github.com/ai-moge/awesome-image-prompts)（CC BY 4.0；提示词整理自公开帖子并署名作者）
+
+- [Awesome-nano-banana-prompts-and-skills (imaginevid-ai)](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills)（CC BY 4.0；提示词与图片权利仍归原作者）
+
+- [Awesome-muse-image-prompts-and-skills (imagineVid)](https://github.com/imagineVid/Awesome-muse-image-prompts-and-skills)（CC BY 4.0；提示词与图片权利仍归原作者）
+
+- [awesome-gpt-image-prompts (opensource-works)](https://github.com/opensource-works/awesome-gpt-image-prompts)（仓库 MIT；所链接的帖子与图片仍归其作者所有）
+
+- [awesome-image-video-prompts (ai-boost)](https://github.com/ai-boost/awesome-image-video-prompts)（仓库代码与笔记 GPL-3.0；提示词与图片归原发布者）
 
 完整出处列表见 [sources.md](sources.md)。
 
