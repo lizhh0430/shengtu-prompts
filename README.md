@@ -1,6 +1,6 @@
 # 生图提示词收集库
 
-从公开网页收集的 AI 生图提示词，目前共 606 条。每条都按来源页面的原文收录，并标注作者和原始出处。每条附一张来自原帖或来源页面的预览图（存放在 images/），仅作效果参考，版权归原作者。
+从公开网页收集的 AI 生图提示词，目前共 706 条。每条都按来源页面的原文收录，并标注作者和原始出处。每条附一张来自原帖或来源页面的预览图（存放在 images/），仅作效果参考，版权归原作者。
 
 在线页面（开启 GitHub Pages 后）：https://lizhh0430.github.io/shengtu-prompts/
 
@@ -74,6 +74,12 @@ python3 -m http.server 8000
 - [awesome-gpt-image-prompts (opensource-works)](https://github.com/opensource-works/awesome-gpt-image-prompts)（仓库 MIT；所链接的帖子与图片仍归其作者所有）
 
 - [awesome-image-video-prompts (ai-boost)](https://github.com/ai-boost/awesome-image-video-prompts)（仓库代码与笔记 GPL-3.0；提示词与图片归原发布者）
+
+- [awesome-nano-banana-3-prompts (freebeatfit)](https://github.com/freebeatfit/awesome-nano-banana-3-prompts)（仓库 MIT；提示词与预览图归各条目所链接的创作者所有）
+
+- [awesome-gpt-image-2-prompts (tigerowo)](https://github.com/tigerowo/awesome-gpt-image-2-prompts)（CC0 1.0；案例来自 X 社区并逐条署名原作者）
+
+- [awesome-ideogram-4.0-prompts (EvoLinkAI)](https://github.com/EvoLinkAI/awesome-ideogram-4.0-prompts)（CC BY 4.0；案例整理自 X 社区及公开发布演示并逐条署名）
 
 完整出处列表见 [sources.md](sources.md)。
 
